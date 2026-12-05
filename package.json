@@ -50,7 +50,7 @@
         "braces": "^3.0.3",
         "micromatch": "^4.0.8",
         "picomatch": "^2.3.2",
-        "cross-spawn": "^7.0.6",
+        "cross-spawn": "^7.1.2",
         "underscore": "^1.13.8",
         "@tootallnate/once": "^2.0.1",
         "yargs-parser": "^22.0.0",
